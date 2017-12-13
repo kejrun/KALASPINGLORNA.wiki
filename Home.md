@@ -19,9 +19,11 @@ git pull
 
 När du har gjort en ändring och vill att andra ska ha den:
 
-git add .
-
 git status
+
+(koll vilka filer som du har ändrat och sen lägg till dem)
+
+git add (filenames)
 
 git commit -m ”kommentar”
 
