@@ -9,9 +9,13 @@ git pull
 
 När du har gjort en ändring och vill att andra ska ha den:
 git add .
+
 git status
+
 git commit -m ”kommentar”
-git pull Check so everything is up to date before you push!
+
+git pull (Check so everything is up to date before you push!)
+
 git push
 
 OBS! Kommentera med ”talande kommentarer” så att det blir lätt att se vad man har gjort för ändringar i de olika versionerna +att det ser mer seriöst ut här i vårt projekt. T.ex. ”changes on order-button” eller ”css for homepage”. 
