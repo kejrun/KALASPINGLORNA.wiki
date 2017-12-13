@@ -6,11 +6,15 @@ Avsluta servern (ctrl+C)
 
 Se till att du ligger i ”KALASPINGLORNA”
 
+***
+
 
 
 När du vill ha den nyaste versionen på din dator:
 
 git pull
+
+***
 
 
 När du har gjort en ändring och vill att andra ska ha den:
