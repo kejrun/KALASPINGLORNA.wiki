@@ -12,6 +12,9 @@ git pull
 
 
 När du har gjort en ändring och vill att andra ska ha den:
+
+***
+
 git add .
 
 git status
