@@ -12,6 +12,14 @@ Se till att du ligger i ”KALASPINGLORNA”
 
 När du vill ha den nyaste versionen på din dator:
 
+git status
+
+(koll vilka filer som du har ändrat och sen lägg till dem)
+
+git add (filenames)
+
+git commit -m ”kommentar”
+
 git pull
 
 ***
