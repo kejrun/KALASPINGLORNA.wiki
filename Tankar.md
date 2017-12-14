@@ -1,1 +1,0 @@
-när vi vill ändra priserna och ml för alla ingredienserna när man byter mellan small, medium och large kanske man kan tänka på ungefär samma sätt som när vi använder switchLang()?
