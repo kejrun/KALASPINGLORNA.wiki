@@ -9,3 +9,5 @@ när man trycker på minus ska inte ingrediensen listas i "my drink", utan det s
 
 Scroll bars i ingredienslistorna istället för hela sidan
 
+det ska bara gå att trycka på 'place order/add to my order' när man valt 5 ingredienser
+
