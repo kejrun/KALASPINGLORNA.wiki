@@ -1,5 +1,5 @@
 CHOOSE YOUR OWN
-när vi vill ändra priserna och ml för alla ingredienserna när man byter mellan small, medium och large kanske man kan tänka på ungefär samma sätt som när vi använder switchLang()?
+KLART: när vi vill ändra priserna och ml för alla ingredienserna när man byter mellan small, medium och large kanske man kan tänka på ungefär samma sätt som när vi använder switchLang()? 
 
 se till att komma åt alla (+/-) knapparna individuellt för att:
 - kunna använda oss av disable.
@@ -10,4 +10,6 @@ när man trycker på minus ska inte ingrediensen listas i "my drink", utan det s
 Scroll bars i ingredienslistorna istället för hela sidan
 
 det ska bara gå att trycka på 'place order/add to my order' när man valt 5 ingredienser
+
+göra storleksknappen markerad på den storlek man är på
 
