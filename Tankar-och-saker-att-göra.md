@@ -13,3 +13,4 @@ det ska bara gå att trycka på 'place order/add to my order' när man valt 5 in
 
 göra storleksknappen markerad på den storlek man är på
 
+Fixa så att priserna fungerar även på extras-sidan
